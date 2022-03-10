@@ -1,0 +1,6 @@
+Bem vindo a Wiki da AngelInvest!
+
+A AngelInvest é uma startup que visa aproximar investidores-anjo e startups que estão começando no mercado atualmente. Através da nossa plataforma online o dono da startup pode expor seu pitch, plano de negócio, métricas em uma espécie de leilão. Dando a possibilidade do investidor visualizar sua empresa e caso tenha interesse dar um lance. O lance mais alto ao fim do período de exposição pode negociar com o dono da startup. A plataforma também ajuda as startups após o investimento estar fechado, auxiliando na gestão, calculo e exibição de suas métricas, cursos, etc.
+
+
+* [Concepção de produto](https://github.com/carlos1270/projetao/wiki/Concep%C3%A7%C3%A3o-do-produto)
